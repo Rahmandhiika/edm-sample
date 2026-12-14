@@ -1,0 +1,115 @@
+<mjml>
+  <mj-head>
+    <mj-title>Stride is on the App Store</mj-title>
+    <mj-preview>Ride together, even when the signal drops. Stride is now on the App Store.</mj-preview>
+    <mj-attributes>
+      <mj-all font-family="-apple-system, 'SF Pro Text', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" />
+      <mj-text font-size="16px" line-height="24px" color="#1F2937" padding="0 0 12px 0" />
+      <mj-section padding="0 24px" />
+    </mj-attributes>
+    <mj-style>
+      .feature-title { font-weight: 600; }
+    </mj-style>
+  </mj-head>
+
+  <mj-body background-color="#EEF2F7" width="600px">
+    <!-- Top bar -->
+    <mj-section padding="24px 24px 12px">
+      <mj-column>
+        <mj-text font-size="13px" color="#64748B" align="center" padding="0">
+          <a href="https://rahmandhika.com/work/stride" style="color:#64748B;">View this email in your browser</a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Hero -->
+    <mj-wrapper background-color="#0F1E33" border-radius="16px 16px 0 0" padding="40px 32px 32px">
+      <mj-section padding="0">
+        <mj-column>
+          <mj-text font-size="13px" letter-spacing="2px" color="#8FB3E8" padding="0 0 12px 0">NOW ON THE APP STORE</mj-text>
+          <mj-text font-size="32px" line-height="40px" font-weight="700" color="#FFFFFF" padding="0 0 16px 0">
+            Ride together, even when the signal drops.
+          </mj-text>
+          <mj-text font-size="17px" line-height="26px" color="#C7D4E6" padding="0 0 24px 0">
+            Stride keeps your touring group connected on the road: one shared route, a group call, and an alert the moment someone goes off route.
+          </mj-text>
+          <mj-button href="https://apps.apple.com/id/app/stride-touring-app/id6835531980" background-color="#3B82F6" color="#FFFFFF" font-size="16px" font-weight="600" border-radius="10px" inner-padding="14px 28px" padding="0" align="left">
+            Download Stride
+          </mj-button>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    <!-- Features -->
+    <mj-wrapper background-color="#FFFFFF" padding="32px 32px 8px" css-class="card">
+      <mj-section padding="0">
+        <mj-column>
+          <mj-text font-size="20px" line-height="28px" font-weight="700" color="#0F1E33" padding="0 0 20px 0">Built for the road, not the desk</mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section padding="0">
+        <mj-column width="50%" padding="0 16px 0 0">
+          <mj-text padding="0 0 4px 0"><span class="feature-title">Group call that stays on</span></mj-text>
+          <mj-text font-size="15px" line-height="22px" color="#475569" padding="0 0 20px 0">Talk over the internet, and keep talking when the signal drops, as long as the group rides close together.</mj-text>
+        </mj-column>
+        <mj-column width="50%" padding="0 16px 0 0">
+          <mj-text padding="0 0 4px 0"><span class="feature-title">Off-route alerts</span></mj-text>
+          <mj-text font-size="15px" line-height="22px" color="#475569" padding="0 0 20px 0">A chime and a voice prompt tell you when you leave the route. No menus to tap while riding.</mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section padding="0">
+        <mj-column width="50%" padding="0 16px 0 0">
+          <mj-text padding="0 0 4px 0"><span class="feature-title">One shared route</span></mj-text>
+          <mj-text font-size="15px" line-height="22px" color="#475569" padding="0 0 20px 0">Plan the stops once. Everyone sees the same route and the ETA to the next stop.</mj-text>
+        </mj-column>
+        <mj-column width="50%" padding="0 16px 0 0">
+          <mj-text padding="0 0 4px 0"><span class="feature-title">Glove-sized controls</span></mj-text>
+          <mj-text font-size="15px" line-height="22px" color="#475569" padding="0 0 20px 0">Mute, deafen and the trip sheet are big enough to press with touchscreen gloves.</mj-text>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    <!-- Proof -->
+    <mj-wrapper background-color="#FFFFFF" padding="0 32px 32px" css-class="card">
+      <mj-section background-color="#EEF4FD" border-radius="12px" padding="24px">
+        <mj-column width="33%">
+          <mj-text font-size="28px" line-height="34px" font-weight="700" color="#0F1E33" align="center" padding="0">172 km</mj-text>
+          <mj-text font-size="13px" line-height="18px" color="#475569" align="center" padding="4px 0 12px">tested on a BSD to Anyer ride</mj-text>
+        </mj-column>
+        <mj-column width="33%">
+          <mj-text font-size="28px" line-height="34px" font-weight="700" color="#0F1E33" align="center" padding="0">10</mj-text>
+          <mj-text font-size="13px" line-height="18px" color="#475569" align="center" padding="4px 0 12px">riders and organizers we talked to</mj-text>
+        </mj-column>
+        <mj-column width="33%">
+          <mj-text font-size="28px" line-height="34px" font-weight="700" color="#0F1E33" align="center" padding="0">6</mj-text>
+          <mj-text font-size="13px" line-height="18px" color="#475569" align="center" padding="4px 0 12px">iPhones on the road at once</mj-text>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    <!-- Closing CTA -->
+    <mj-wrapper background-color="#FFFFFF" border-radius="0 0 16px 16px" padding="0 32px 40px" css-class="card">
+      <mj-section padding="0">
+        <mj-column>
+          <mj-text padding="0 0 20px 0">Planning a ride this weekend? Set up your group in Stride before you leave, so nobody gets lost at the first turn.</mj-text>
+          <mj-button href="https://apps.apple.com/id/app/stride-touring-app/id6835531980" background-color="#0F1E33" color="#FFFFFF" font-size="16px" font-weight="600" border-radius="10px" inner-padding="14px 28px" padding="0" align="left">
+            Get Stride on the App Store
+          </mj-button>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    <!-- Footer -->
+    <mj-section padding="24px 24px 40px">
+      <mj-column>
+        <mj-text font-size="12px" line-height="18px" color="#64748B" align="center" padding="0">
+          Stride by Team Sop Ayam, Apple Developer Academy @ BINUS.<br />
+          Sample email built by Rahmandhika as an EDM portfolio piece.<br />
+          <a href="#" style="color:#64748B;">Unsubscribe</a> · <a href="https://rahmandhika.com/work/stride" style="color:#64748B;">Read the case study</a>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+  </mj-body>
+</mjml>
